@@ -1,0 +1,62 @@
+export const colors = {
+  background: '#f4f6f8',
+  card: '#FFFFFF',
+  cardSoft: '#F7F9FC',
+  white: '#FFFFFF',
+  primary: '#1EA7E9',
+  primaryDark: '#198EC7',
+  primarySoft: '#CCEFFF',
+  accent: '#42D0B9',
+  text: '#172335',
+  textMuted: '#7E8A99',
+  border: '#E5EAF1',
+  mapSurface: '#F0F2F5',
+  mapArea: '#E5E8ED',
+  warning: '#C68600',
+  onDark: '#E9F5FF',
+  onDarkMuted: '#D7E5F4',
+  onDarkSubtle: '#D6E4F2',
+  overlayDarkStart: 'rgba(0,0,0,0.2)',
+  overlayDarkEnd: 'rgba(4,10,20,0.7)',
+  overlayMedium: 'rgba(0,0,0,0.3)',
+  heroOverlay: 'rgba(0,0,0,0.3)',
+  glassBg: 'rgba(212, 226, 240, 0.22)',
+  glassBorder: 'rgba(255,255,255,0.45)',
+  whiteAlpha30: 'rgba(255,255,255,0.3)',
+  whiteAlpha35: 'rgba(255,255,255,0.35)',
+  whiteAlpha90: 'rgba(255,255,255,0.9)',
+  glassOverlay: 'rgba(212, 226, 240, 0.26)',
+  tabInactive: '#B3BDCA',
+  star: '#FDBA21',
+  rating: '#C68600',
+  mintSoft: '#DDF8F3',
+  teal: '#1A8F8A',
+  danger: '#F66868',
+  dark: '#0F1725',
+  success: '#2CBF7D',
+};
+
+export const spacing = {
+  xxs: 4,
+  xs: 6,
+  sm: 10,
+  md: 16,
+  lg: 22,
+  xl: 30,
+  xxl: 40,
+};
+
+export const radius = {
+  sm: 12,
+  md: 18,
+  lg: 24,
+  pill: 999,
+};
+
+export const fonts = {
+  regular: 'Manrope_400Regular',
+  medium: 'Manrope_500Medium',
+  semibold: 'Manrope_600SemiBold',
+  bold: 'Manrope_700Bold',
+  extrabold: 'Manrope_800ExtraBold',
+};
