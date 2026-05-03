@@ -71,10 +71,10 @@ export function LoginScreen({ navigation }) {
 
           <View style={styles.socials}>
             <View style={styles.socialItem}>
-              <PrimaryButton title="Google" variant="ghost" onPress={() => {}} />
+              <PrimaryButton title="Google" variant="ghost" onPress={() => { }} />
             </View>
             <View style={styles.socialItem}>
-              <PrimaryButton title="Apple" variant="ghost" onPress={() => {}} />
+              <PrimaryButton title="Apple" variant="ghost" onPress={() => { }} />
             </View>
           </View>
         </View>
