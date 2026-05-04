@@ -174,13 +174,13 @@ const styles = StyleSheet.create({
     padding: spacing.sm,
   },
   assistant: {
-    backgroundColor: '#E7F3EA',
+    backgroundColor: colors.mintSoft,
     borderWidth: 1,
-    borderColor: '#D3E5D8',
+    borderColor: colors.border,
     alignSelf: 'flex-start',
   },
   user: {
-    backgroundColor: '#DCEEFF',
+    backgroundColor: colors.primarySoft,
     alignSelf: 'flex-end',
   },
   messageText: {
@@ -218,7 +218,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     right: spacing.xs,
     top: spacing.xs,
-    backgroundColor: 'rgba(0,0,0,0.45)',
+    backgroundColor: colors.overlayMedium,
     borderRadius: radius.pill,
     paddingHorizontal: spacing.xs,
     paddingVertical: 2,

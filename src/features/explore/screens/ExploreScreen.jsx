@@ -81,21 +81,21 @@ export function ExploreScreen({ navigation }) {
             />
 
             <LinearGradient
-              colors={['transparent', 'rgba(0,0,0,0.8)']}
+              colors={['transparent', colors.overlayDarkEnd]}
               style={styles.gradient}
             />
             <View style={{ padding: 12, gap: 8, marginBottom: 16 }}>
               <Text style={styles.editorsChoiseTitle}>Editor's Choise</Text>
               <Text style={styles.editorsChoiseText}>Tian Shan Range</Text>
-              <Text style={{ color: 'white', width: 240 }}>Experience the legendary "Celestial Mountains" and their hidden valleys.</Text>
+              <Text style={{ color: colors.white, width: 240 }}>Experience the legendary "Celestial Mountains" and their hidden valleys.</Text>
               <View style={{ display: "flex", flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-                  <FontAwesome5 name="hiking" size={14} color="white" />
-                  <Text style={{ color: 'white', fontSize: 12, marginTop: 4 }}>120+ Trails</Text>
+                  <FontAwesome5 name="hiking" size={14} color={colors.white} />
+                  <Text style={{ color: colors.white, fontSize: 12, marginTop: 4 }}>120+ Trails</Text>
                 </View>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-                  <MaterialCommunityIcons name="weather-partly-cloudy" size={14} color="white" />
-                  <Text style={{ color: 'white', fontSize: 12, marginTop: 4 }}>Best in Summer</Text>
+                  <MaterialCommunityIcons name="weather-partly-cloudy" size={14} color={colors.white} />
+                  <Text style={{ color: colors.white, fontSize: 12, marginTop: 4 }}>Best in Summer</Text>
                 </View>
               </View>
             </View>
@@ -113,7 +113,7 @@ export function ExploreScreen({ navigation }) {
             <View>
               <Image source={{ uri: item.image }} style={styles.cardImage} />
               <View style={styles.bookmark}>
-                <Ionicons name="bookmark-outline" size={24} color="black" />
+                <Ionicons name="bookmark-outline" size={24} color={colors.text} />
               </View>
             </View>
             <View style={styles.cardBody}>
@@ -139,7 +139,7 @@ export function ExploreScreen({ navigation }) {
                         height: 32,
                         borderRadius: 16,
                         borderWidth: 2,
-                        borderColor: '#fff',
+                        borderColor: colors.white,
                         marginLeft: index === 0 ? 0 : -12, 
                         zIndex: item.likers.length - index, 
                       }}
@@ -151,12 +151,12 @@ export function ExploreScreen({ navigation }) {
                       width: 32,
                       height: 32,
                       borderRadius: 16,
-                      backgroundColor: '#E1E4E8',
+                      backgroundColor: colors.border,
                       justifyContent: 'center',
                       alignItems: 'center',
                       marginLeft: -12,
                       borderWidth: 2,
-                      borderColor: '#fff',
+                      borderColor: colors.white,
                       zIndex: 0,
                     }}>
                       <Text style={{ fontSize: 10, fontWeight: 'bold', color: colors.text }}>
@@ -246,7 +246,7 @@ const styles = StyleSheet.create({
     fontFamily: fonts.semibold,
   },
   filterTextActive: {
-    color: '#fff',
+    color: colors.white,
   },
   editorCard: {
     borderRadius: radius.md,
@@ -318,7 +318,7 @@ const styles = StyleSheet.create({
     height: 200,
   },
   rating: {
-    color: '#C68600',
+    color: colors.rating,
     fontSize: 11,
     fontFamily: fonts.bold,
   },
@@ -339,7 +339,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: radius.pill,
-    backgroundColor: 'rgba(255, 255, 255, 0.8)',
+    backgroundColor: colors.whiteAlpha90,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
     justifyContent: 'flex-end',
   },
   editorsChoiseText: {
-    color: 'white', 
+    color: colors.white, 
     fontSize: 32, 
     fontWeight: 'bold'
   },
@@ -369,7 +369,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: radius.sm,
-    color: 'white',
+    color: colors.white,
     fontSize: 12,
     fontWeight: '600',
     textTransform: 'uppercase',

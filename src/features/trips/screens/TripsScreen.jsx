@@ -12,7 +12,7 @@ const plans = [
 
 export function TripsScreen() {
   return (
-    <LinearGradient colors={['#06131E', '#0B2333']} style={styles.bg}>
+    <LinearGradient colors={[colors.dark, colors.text]} style={styles.bg}>
       <SafeAreaView style={styles.safe}>
         <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
           <Text style={styles.title}>My Trips</Text>

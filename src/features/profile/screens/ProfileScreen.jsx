@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useRef, useState } from 'react';
-import { Animated, Easing, Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Animated, Easing, Image, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { colors, fonts, radius, spacing } from '../../../shared/theme/theme';
@@ -20,7 +20,7 @@ export function ProfileScreen() {
       toValue: 1,
       duration: 520,
       easing: Easing.out(Easing.cubic),
-      useNativeDriver: true,
+      useNativeDriver: Platform.OS !== 'web',
     }).start(() => {
       signOut();
       progress.setValue(0);
@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
   logoutText: {
     color: colors.primary,
     fontSize: 20,
-    marginLeft: 130,
+    marginLeft: 110,
     height: '70%',
     fontFamily: fonts.bold,
   },

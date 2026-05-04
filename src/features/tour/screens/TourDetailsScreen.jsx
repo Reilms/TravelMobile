@@ -128,7 +128,7 @@ export function TourDetailsScreen({ navigation }) {
         <Text style={styles.blockTitle}>Highlights</Text>
         <View style={styles.highlightRow}>
           <View style={styles.highlightItem}>
-            <Ionicons name="triangle" size={14} color="#FF8B5C" />
+            <Ionicons name="triangle" size={14} color={colors.warning} />
             <Text style={styles.highlightLabel}>STAY IN{`\n`}YURT</Text>
           </View>
           <View style={styles.highlightItem}>
@@ -220,7 +220,7 @@ const styles = StyleSheet.create({
   },
   heroOverlay: {
     flex: 1,
-    backgroundColor: 'rgba(0,0,0,0.2)',
+    backgroundColor: colors.overlayDarkStart,
     padding: spacing.md,
     borderBottomLeftRadius: radius.lg,
     borderBottomRightRadius: radius.lg,
@@ -307,7 +307,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.xxs,
-    backgroundColor: '#FFF1E8',
+    backgroundColor: colors.primarySoft,
     paddingHorizontal: spacing.xs,
     paddingVertical: spacing.xxs,
     borderRadius: radius.pill,
